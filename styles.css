@@ -1,0 +1,104 @@
+* { box-sizing: border-box; 
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;}
+
+body {  
+    margin: 0 auto;
+    padding: 0 50px;
+    min-height: 100vh;
+    max-width: 1200px;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: solid 1px;
+    margin-bottom: 20px;
+}
+
+.logo {
+    letter-spacing: 3px;
+}
+
+.user-nav-list ,
+.category-list
+ {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    align-items: center;
+    color: rgb(120, 120, 120);
+}
+
+.category-list {
+    padding: 0;
+}
+
+.product-card {
+    display: grid;
+    grid-template-columns: 1fr  1fr;
+    gap: 20px
+}
+
+.main-photo {
+    background-image: url(./assets/product2.jpeg);
+    height: 350px;
+    background-size: cover;
+
+}
+
+.thumbnails-container {
+    display: flex;
+    gap: 10px;
+} 
+
+.thumb {
+    height: 120px;     
+    flex: 1;             
+    background-size: cover;
+    background-position: center;
+    margin-top: 10px;
+}
+
+.p-1 {
+    background-image: url(./assets/product3.jpeg);
+}
+
+.p-2 {
+    background-image: url(./assets/product2.jpeg);
+}
+
+.p-3 {
+    background-image: url(./assets/product1.jpeg);
+}
+
+.product-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.product-description {
+    font-size: 18px;
+    color: rgb(120, 120, 120);
+    margin-top: 0;
+    line-height: 1.6;
+}
+
+.product-price {
+    padding-bottom: 20px;
+    border-bottom: solid 1px;
+    font-size: 28px;
+    margin-top: 0;
+}
+
+.add-to-cart-btn {
+    height: 40px;
+    width: 180px;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    background-color: #333; 
+    cursor: pointer;        
+    transition: 0.3s;
+    
+}
